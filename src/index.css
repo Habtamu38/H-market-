@@ -1,0 +1,64 @@
+@import "tailwindcss";
+
+:root {
+  --color-bg-page: #f8fafc; /* slate-50 */
+  --color-bg-card: #ffffff; /* white */
+  --color-text-main: #0f172a; /* slate-900 */
+  --color-text-muted: #64748b; /* slate-500 */
+  --color-border-main: #f1f5f9; /* slate-100 */
+  --color-border-card: #e2e8f0; /* slate-200 */
+  --color-bg-alt: #f1f5f9; /* slate-100 */
+}
+
+.dark {
+  --color-bg-page: #0b0f19; /* premium very dark slate */
+  --color-bg-card: #151f32; /* elegant dark navy-slate */
+  --color-text-main: #f8fafc; /* slate-50 */
+  --color-text-muted: #94a3b8; /* slate-400 */
+  --color-border-main: #22314a; /* dark blue-slate border */
+  --color-border-card: #2c3e5a;
+  --color-bg-alt: #1c2a3f;
+}
+
+@theme {
+  --color-bg-page: var(--color-bg-page);
+  --color-bg-card: var(--color-bg-card);
+  --color-text-main: var(--color-text-main);
+  --color-text-muted: var(--color-text-muted);
+  --color-border-main: var(--color-border-main);
+  --color-border-card: var(--color-border-card);
+  --color-bg-alt: var(--color-bg-alt);
+}
+
+/* smooth transitions for theme switching */
+body {
+  transition: background-color 0.3s ease, color 0.3s ease, border-color 0.3s ease;
+}
+
+/* Print Utilities */
+@media print {
+  body {
+    background: white !important;
+    color: black !important;
+  }
+  /* Hide the React root elements and modal backdrops except the receipt */
+  #root > :not(.print-section), 
+  .no-print {
+    display: none !important;
+  }
+  
+  .print-section {
+    display: block !important;
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 100%;
+    margin: 0 !important;
+    padding: 0 !important;
+    border: none !important;
+    box-shadow: none !important;
+    background: white !important;
+    color: black !important;
+  }
+}
+

@@ -1,0 +1,6 @@
+{
+  "name": "H-Market Electronics",
+  "description": "Your Trusted Electronics Store - A modern, clean, mobile-friendly e-commerce application with intuitive navigation, wishlist, shopping cart, interactive product details, customer reviews, order history, and bilingual Amharic/English support.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
